@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-11-28 20:28:46*
+*Last synced: 2026-11-29 20:47:49*
+
+### [Siddharth Satish Katariya and Anr. Vs. Jitendra Palande, RP of Superfine Profiles & Extrusions Pvt. Ltd. and Anr. – NCLT, Mumbai Bench](https://ibclaw.in/siddharth-satish-katariya-and-anr-vs-jitendra-palande-rp-of-superfine-profiles-extrusions-pvt-ltd-and-anr-nclt-mumbai-bench/)
+- **Published:** Sun, 29 Nov 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Alchemist Asset Reconstruction Company Ltd. Vs. Anuraj Real Estates Pvt. Ltd. – NCLT, Chandigarh Bench](https://ibclaw.in/alchemist-asset-reconstruction-company-ltd-vs-anuraj-real-estates-pvt-ltd-nclt-chandigarh-bench/)
+- **Published:** Sun, 29 Nov 2026 20:02:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Transasia Bio-Medicals Ltd. Vs. Arun Kishanlal Bagaria, RP of Sankalp Siddhi Developers Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/transasia-bio-medicals-ltd-vs-arun-kishanlal-bagaria-rp-of-sankalp-siddhi-developers-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Sun, 29 Nov 2026 20:29:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLAT Refuses Stay on Alba Asia Winding-Up Order Under Companies Act](https://ibclaw.in/nclat-refuses-stay-on-alba-asia-winding-up-order-under-companies-act/)
 - **Published:** Sat, 28 Nov 2026 09:21:02 +0000
