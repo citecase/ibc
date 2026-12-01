@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-11-29 20:47:49*
+*Last synced: 2026-12-01 02:56:51*
+
+### [Shri Niwas Leasing and Finance Ltd. Vs. Tiaan Consumer Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/shri-niwas-leasing-and-finance-ltd-vs-tiaan-consumer-ltd-nclt-ahmedabad-bench/)
+- **Published:** Mon, 30 Nov 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NTPC Ltd. Vs. Purusottam Behera, Liquidator – NCLT, Hyderabad Bench](https://ibclaw.in/ntpc-ltd-vs-purusottam-behera-liquidator-nclt-hyderabad-bench/)
+- **Published:** Mon, 30 Nov 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [State Bank of India Vs. Sri Laksmikantha Spinners Ltd. – NCLT, Hyderabad Bench](https://ibclaw.in/state-bank-of-india-vs-sri-laksmikantha-spinners-ltd-nclt-hyderabad-bench/)
+- **Published:** Mon, 30 Nov 2026 20:25:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Siddharth Satish Katariya and Anr. Vs. Jitendra Palande, RP of Superfine Profiles & Extrusions Pvt. Ltd. and Anr. – NCLT, Mumbai Bench](https://ibclaw.in/siddharth-satish-katariya-and-anr-vs-jitendra-palande-rp-of-superfine-profiles-extrusions-pvt-ltd-and-anr-nclt-mumbai-bench/)
 - **Published:** Sun, 29 Nov 2026 20:00:00 +0000
