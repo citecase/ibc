@@ -1,6 +1,22 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-01 02:56:51*
+*Last synced: 2026-12-02 03:21:00*
+
+### [Weekly Overview| Supreme Court Judgments: November 23 – November 27, 2026](https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-november-23-november-27-2026-1626844)
+- **Published:** Tue, 01 Dec 2026 11:14:24 GMT
+- **Source:** https://verdictum.in/feed
+
+### [Sami-Sabinsa Group Ltd. and Anr. – NCLT, Bengaluru Bench](https://ibclaw.in/sami-sabinsa-group-ltd-and-anr-nclt-bengaluru-bench/)
+- **Published:** Tue, 01 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Anand Shyamsunder Sangai and Anr. Vs. Phoenix Industries Ltd. and Ors. – NCLT, Ahmedabad Bench](https://ibclaw.in/anand-shyamsunder-sangai-and-anr-vs-phoenix-industries-ltd-and-ors-nclt-ahmedabad-bench-2/)
+- **Published:** Tue, 01 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Maxim Tubes Company Pvt. Ltd. and Anr. – NCLT, Ahmedabad Bench](https://ibclaw.in/maxim-tubes-company-pvt-ltd-and-anr-nclt-ahmedabad-bench/)
+- **Published:** Tue, 01 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Shri Niwas Leasing and Finance Ltd. Vs. Tiaan Consumer Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/shri-niwas-leasing-and-finance-ltd-vs-tiaan-consumer-ltd-nclt-ahmedabad-bench/)
 - **Published:** Mon, 30 Nov 2026 19:59:00 +0000
