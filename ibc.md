@@ -1,6 +1,46 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-02 03:21:00*
+*Last synced: 2026-12-03 08:03:27*
+
+### [Tarpan Prints Pvt. Ltd. Vs. Vidhata Synthetics Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/tarpan-prints-pvt-ltd-vs-vidhata-synthetics-pvt-ltd-nclt-ahmedabad-bench/)
+- **Published:** Wed, 02 Dec 2026 21:04:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Finlender Capital Pvt. Ltd. Vs. Oasis Realtech Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/finlender-capital-pvt-ltd-vs-oasis-realtech-pvt-ltd-nclt-new-delhi-bench/)
+- **Published:** Wed, 02 Dec 2026 21:05:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Vikas Traders Vs. Starrh Almond King Pvt. Ltd. – NCLT, Amaravati Bench](https://ibclaw.in/vikas-traders-vs-starrh-almond-king-pvt-ltd-nclt-amaravati-bench/)
+- **Published:** Wed, 02 Dec 2026 21:05:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Pradeep Kumar Vs. Rakesh Kumar Jindal (RP) and Anr. – NCLT, Allahabad Bench](https://ibclaw.in/pradeep-kumar-vs-rakesh-kumar-jindal-rp-and-anr-nclt-allahabad-bench-2/)
+- **Published:** Wed, 02 Dec 2026 21:05:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Kamlesh Kumar Upadhyay (Suspended Director), Kashyapi Infrastructure Pvt. Ltd. Vs. Satya Prakash Gupta (IRP Appointed) and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/kamlesh-kumar-upadhyay-suspended-director-kashyapi-infrastructure-pvt-ltd-vs-satya-prakash-gupta-irp-appointed-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Wed, 02 Dec 2026 21:44:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCJ Infrastructure Pvt. Ltd. and Anr. – NCLT, Principal Bench](https://ibclaw.in/ncj-infrastructure-pvt-ltd-and-anr-nclt-principal-bench/)
+- **Published:** Wed, 02 Dec 2026 22:04:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Greater Noida Industrial Development Authority Vs. Gyan Chandra Mishra, RP for Mascot Soho Homes Pvt. Ltd. and Anr. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/greater-noida-industrial-development-authority-vs-gyan-chandra-mishra-rp-for-mascot-soho-homes-pvt-ltd-and-anr-nclat-principal-bench-new-delhi/)
+- **Published:** Wed, 02 Dec 2026 23:14:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Chandrashekhar B. Panchal, Personal Guarantor to Archon Engicon Ltd. Vs. CA Vineeta Maheshwari, RP and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/chandrashekhar-b-panchal-personal-guarantor-to-archon-engicon-ltd-vs-ca-vineeta-maheshwari-rp-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Thu, 03 Dec 2026 00:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Sunstar Home Appliances Pvt. Ltd. Vs. Ritu Rastogi, RP of Syska LED Lights Pvt. Ltd. and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/sunstar-home-appliances-pvt-ltd-vs-ritu-rastogi-rp-of-syska-led-lights-pvt-ltd-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Thu, 03 Dec 2026 01:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [When Delay Changes the Value of a Corporate Debtor: Who Should Bear the Risk under the IBC? – By Harsh Raj & Shreyas Rai](https://ibclaw.in/when-delay-changes-the-value-of-a-corporate-debtor-who-should-bear-the-risk-under-the-ibc-by-harsh-raj-shreyas-rai/)
+- **Published:** Thu, 03 Dec 2026 05:45:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Weekly Overview| Supreme Court Judgments: November 23 – November 27, 2026](https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-november-23-november-27-2026-1626844)
 - **Published:** Tue, 01 Dec 2026 11:14:24 GMT
