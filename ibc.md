@@ -1,6 +1,38 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-03 08:03:27*
+*Last synced: 2026-12-04 08:05:39*
+
+### [Kushal Finnovation Capital Pvt. Ltd. Vs. Neelamber Agrotech Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/kushal-finnovation-capital-pvt-ltd-vs-neelamber-agrotech-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Thu, 03 Dec 2026 20:23:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Vimal Kumar Dhall and Ors. Vs. Osho Forge Ltd. and Ors. – NCLT, Allahabad Bench](https://ibclaw.in/vimal-kumar-dhall-and-ors-vs-osho-forge-ltd-and-ors-nclt-allahabad-bench/)
+- **Published:** Thu, 03 Dec 2026 21:04:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Total Cardio Vascular Solutions Pvt. Ltd. and Anr. – NCLT, Ahmedabad Bench](https://ibclaw.in/total-cardio-vascular-solutions-pvt-ltd-and-anr-nclt-ahmedabad-bench/)
+- **Published:** Thu, 03 Dec 2026 21:04:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Late R.K. Mehra Vs. Union of India and Ors. – NCLT, Principal Bench](https://ibclaw.in/late-r-k-mehra-vs-union-of-india-and-ors-nclt-principal-bench/)
+- **Published:** Thu, 03 Dec 2026 21:04:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Renahan Vamakesan, Liquidator of Rubber Wood India Pvt. Ltd. – NCLT, Kochi Bench](https://ibclaw.in/renahan-vamakesan-liquidator-of-rubber-wood-india-pvt-ltd-nclt-kochi-bench/)
+- **Published:** Thu, 03 Dec 2026 21:05:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Q-Max Supply Chain Co. Ltd. Vs. Holitech India Pvt. Ltd. – NCLT, Allahabad Bench](https://ibclaw.in/q-max-supply-chain-co-ltd-vs-holitech-india-pvt-ltd-nclt-allahabad-bench/)
+- **Published:** Thu, 03 Dec 2026 21:05:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Says SAT Has Jurisdiction Over Stock Exchange Delisting Challenges](https://ibclaw.in/nclat-says-sat-has-jurisdiction-over-stock-exchange-delisting-challenges/)
+- **Published:** Fri, 04 Dec 2026 00:36:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [The Litigation Clock: Limitation and Certified Copies under the Companies Act, 2013 and the Insolvency and Bankruptcy Code, 2016 – By CS Vipin Sharma](https://ibclaw.in/the-litigation-clock-limitation-and-certified-copies-under-the-companies-act-2013-and-the-insolvency-and-bankruptcy-code-2016-by-cs-vipin-sharma/)
+- **Published:** Fri, 04 Dec 2026 05:11:27 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Tarpan Prints Pvt. Ltd. Vs. Vidhata Synthetics Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/tarpan-prints-pvt-ltd-vs-vidhata-synthetics-pvt-ltd-nclt-ahmedabad-bench/)
 - **Published:** Wed, 02 Dec 2026 21:04:00 +0000
