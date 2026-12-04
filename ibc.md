@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-04 08:05:39*
+*Last synced: 2026-12-04 21:05:47*
+
+### [IBC Laws Today | Daily Case Laws Updates | 04 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-04-december-2026/)
+- **Published:** Fri, 04 Dec 2026 13:13:32 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT: Third-Party Payment of Corporate Debt Is Not Preferential Transaction](https://ibclaw.in/nclat-third-party-payment-of-corporate-debt-is-not-preferential-transaction/)
+- **Published:** Fri, 04 Dec 2026 14:51:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Allahabad: MSME Promoters Cannot Claim EMD Waiver Under Section 240A](https://ibclaw.in/nclt-allahabad-msme-promoters-cannot-claim-emd-waiver-under-section-240a/)
+- **Published:** Fri, 04 Dec 2026 15:51:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Kushal Finnovation Capital Pvt. Ltd. Vs. Neelamber Agrotech Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/kushal-finnovation-capital-pvt-ltd-vs-neelamber-agrotech-pvt-ltd-nclt-mumbai-bench/)
 - **Published:** Thu, 03 Dec 2026 20:23:00 +0000
