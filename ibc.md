@@ -1,6 +1,30 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-04 21:05:47*
+*Last synced: 2026-12-05 08:15:29*
+
+### [NCLAT orders distribution of Jet Airways liquidation funds among employees, airports and SBI](https://www.barandbench.com/news/litigation/nclat-orders-distribution-of-jet-airways-liquidation-funds-among-employees-airports-and-sbi)
+- **Published:** Wed, 02 Dec 2026 17:33:43 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [NCLT rejects WhatsApp chat defence, admits Delius Pharma into insolvency](https://www.barandbench.com/news/nclt-rejects-whatsapp-chat-defence-admits-delius-pharma-into-insolvency)
+- **Published:** Wed, 02 Dec 2026 20:02:46 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [NCLT gives Oberoi Hotels 9 days to respond to $3 million insolvency plea by former senior executive](https://www.barandbench.com/news/nclt-grants-oberoi-hotels-9-days-to-respond-to-57-crore-insolvency-plea-by-former-executives)
+- **Published:** Wed, 02 Dec 2026 20:15:16 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [Fortis moves NCLT to oppose Shivinder Singh’s personal insolvency plea; cites ₹397 crore fund diversion](https://www.barandbench.com/news/litigation/fortis-moves-nclt-to-oppose-shivinder-singhs-personal-insolvency-plea-cites-397-crore-fund-diversion)
+- **Published:** Sat, 05 Dec 2026 12:09:32 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [Insolvency Bulletin – Weekly Case Laws Digest: 29 November to 5 December, 2026](https://ibclaw.in/insolvency-bulletin-weekly-case-laws-digest-29-november-to-5-december-2026/)
+- **Published:** Sat, 05 Dec 2026 05:35:59 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Mumbai Orders Jayant Structurals Winding Up Over Functional Deadlock](https://ibclaw.in/nclt-mumbai-orders-jayant-structurals-winding-up-over-functional-deadlock/)
+- **Published:** Sat, 05 Dec 2026 07:50:04 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [IBC Laws Today | Daily Case Laws Updates | 04 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-04-december-2026/)
 - **Published:** Fri, 04 Dec 2026 13:13:32 +0000
