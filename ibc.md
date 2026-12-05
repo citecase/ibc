@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-05 08:15:29*
+*Last synced: 2026-12-05 20:48:18*
+
+### [NCLT Mumbai Admits Neelamber Agrotech to CIRP Over Invoice Financing Default](https://ibclaw.in/nclt-mumbai-admits-neelamber-agrotech-to-cirp-over-invoice-financing-default/)
+- **Published:** Sat, 05 Dec 2026 09:20:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLAT orders distribution of Jet Airways liquidation funds among employees, airports and SBI](https://www.barandbench.com/news/litigation/nclat-orders-distribution-of-jet-airways-liquidation-funds-among-employees-airports-and-sbi)
 - **Published:** Wed, 02 Dec 2026 17:33:43 +0530
