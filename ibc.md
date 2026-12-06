@@ -1,6 +1,30 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-05 20:48:18*
+*Last synced: 2026-12-06 20:49:59*
+
+### [Chairman of Monitoring Committee, RKI Builders Vs. Adavalli Rajendra Prasad and Anr. – NCLT, Hyderabad Bench](https://ibclaw.in/chairman-of-monitoring-committee-rki-builders-vs-adavalli-rajendra-prasad-and-anr-nclt-hyderabad-bench/)
+- **Published:** Sun, 06 Dec 2026 20:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Veera Brahma Rao Arekapudi, IRP of KSK Wind Power Sankonahatti Athni Pvt. Ltd. – NCLT, Hyderabad Bench](https://ibclaw.in/veera-brahma-rao-arekapudi-irp-of-ksk-wind-power-sankonahatti-athni-pvt-ltd-nclt-hyderabad-bench/)
+- **Published:** Sun, 06 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Amarpal (RP) – NCLT, New Delhi Bench](https://ibclaw.in/amarpal-rp-nclt-new-delhi-bench/)
+- **Published:** Sun, 06 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Arvind Kumar and Anr. Vs. Auriga Buildwell Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/arvind-kumar-and-anr-vs-auriga-buildwell-pvt-ltd-nclt-new-delhi-bench/)
+- **Published:** Sun, 06 Dec 2026 20:12:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Unmesh Manohar Joshi Vs. IL&FS Financial Services Ltd. and Anr. – NCLT, Mumbai Bench](https://ibclaw.in/unmesh-manohar-joshi-vs-ilfs-financial-services-ltd-and-anr-nclt-mumbai-bench/)
+- **Published:** Sun, 06 Dec 2026 20:14:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Smartworks Coworking Spaces Ltd. Vs. Registrar of Companies, Delhi-1 and Ors. – NCLT, New Delhi Bench](https://ibclaw.in/smartworks-coworking-spaces-ltd-vs-registrar-of-companies-delhi-1-and-ors-nclt-new-delhi-bench/)
+- **Published:** Sun, 06 Dec 2026 20:14:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLT Mumbai Admits Neelamber Agrotech to CIRP Over Invoice Financing Default](https://ibclaw.in/nclt-mumbai-admits-neelamber-agrotech-to-cirp-over-invoice-financing-default/)
 - **Published:** Sat, 05 Dec 2026 09:20:03 +0000
