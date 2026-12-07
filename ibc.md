@@ -1,6 +1,34 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-06 20:49:59*
+*Last synced: 2026-12-07 08:47:46*
+
+### [M. Ashokan and Ors. Vs. Vadakara Coconut Farmers Producer Company Ltd. and Ors. – NCLT, Kochi Bench](https://ibclaw.in/m-ashokan-and-ors-vs-vadakara-coconut-farmers-producer-company-ltd-and-ors-nclt-kochi-bench/)
+- **Published:** Mon, 07 Dec 2026 05:22:50 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Polylon Industries Vs. Mohit Chawla, Liquidator of Osil Exports Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/polylon-industries-vs-mohit-chawla-liquidator-of-osil-exports-ltd-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 05:40:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Hynite Farms Pvt. Ltd. Vs. Gyan Chandra Mishra and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/hynite-farms-pvt-ltd-vs-gyan-chandra-mishra-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 05:52:47 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Wellfin Corporation and Madhav Solar Pvt. Ltd. Vs. Bhavan Trivedi, Erstwhile, RP of Button Industries Pvt. Ltd. and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/wellfin-corporation-and-madhav-solar-pvt-ltd-vs-bhavan-trivedi-erstwhile-rp-of-button-industries-pvt-ltd-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 06:35:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Mukul Kumar Vs. Insolvency and Bankruptcy Board of India – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/mukul-kumar-vs-insolvency-and-bankruptcy-board-of-india-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 06:41:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Rajesh Patel Vs. Vandana Garg, RP of Vilsons Roofing Product Pvt. Ltd. and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/rajesh-patel-vs-vandana-garg-rp-of-vilsons-roofing-product-pvt-ltd-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 06:47:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Liquidator, City Co-Operative Bank Ltd. Vs. Rajnessh Jaiswal, Liquidator of Kandivli Balaji Investment Pvt. Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/liquidator-city-co-operative-bank-ltd-vs-rajnessh-jaiswal-liquidator-of-kandivli-balaji-investment-pvt-ltd-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 06:53:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Chairman of Monitoring Committee, RKI Builders Vs. Adavalli Rajendra Prasad and Anr. – NCLT, Hyderabad Bench](https://ibclaw.in/chairman-of-monitoring-committee-rki-builders-vs-adavalli-rajendra-prasad-and-anr-nclt-hyderabad-bench/)
 - **Published:** Sun, 06 Dec 2026 20:10:00 +0000
