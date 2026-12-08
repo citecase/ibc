@@ -1,6 +1,30 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-08 02:28:11*
+*Last synced: 2026-12-08 18:56:53*
+
+### [NCLAT Upholds Two-Year Suspension Despite Directory Regulation 35A Timelines](https://ibclaw.in/nclat-upholds-two-year-suspension-despite-directory-regulation-35a-timelines/)
+- **Published:** Tue, 08 Dec 2026 02:50:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Gauhati High Court Upholds NCLT’s Forfeiture of Section 7 IBC Reply Right](https://ibclaw.in/gauhati-high-court-upholds-nclts-forfeiture-of-section-7-ibc-reply-right/)
+- **Published:** Tue, 08 Dec 2026 03:50:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT: Section 240A Does Not Permit MSME Promoters to Submit Late Plans](https://ibclaw.in/nclat-section-240a-does-not-permit-msme-promoters-to-submit-late-plans/)
+- **Published:** Tue, 08 Dec 2026 04:35:04 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Protected: The Duty to Give Reasons: Reimagining Judicial Review of Committee of Creditors Decisions under the Insolvency and Bankruptcy Code, 2016 – By Adv. Rudraksh Anand & Adv. Saniya Mishra](https://ibclaw.in/the-duty-to-give-reasons-reimagining-judicial-review-of-committee-of-creditors-decisions-under-the-insolvency-and-bankruptcy-code-2016-by-adv-rudraksh-anand-adv-saniya-mishra/)
+- **Published:** Tue, 08 Dec 2026 07:42:57 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Sumiran Foods Pvt. Ltd. and Ors. Vs. Joint Registrar NCLT, Ahmedabad – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/sumiran-foods-pvt-ltd-and-ors-vs-joint-registrar-nclt-ahmedabad-nclat-principal-bench-new-delhi/)
+- **Published:** Tue, 08 Dec 2026 12:45:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 08 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-08-december-2026/)
+- **Published:** Tue, 08 Dec 2026 14:38:02 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Nalneesh Builders Pvt. Ltd. and Ors. Vs. Navneet Kumar Gupta, RP of Ansal Properties and Infrastructure Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/nalneesh-builders-pvt-ltd-and-ors-vs-navneet-kumar-gupta-rp-of-ansal-properties-and-infrastructure-ltd-nclat-principal-bench-new-delhi/)
 - **Published:** Mon, 07 Dec 2026 20:38:00 +0000
