@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-07 08:47:46*
+*Last synced: 2026-12-08 02:28:11*
+
+### [Nalneesh Builders Pvt. Ltd. and Ors. Vs. Navneet Kumar Gupta, RP of Ansal Properties and Infrastructure Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/nalneesh-builders-pvt-ltd-and-ors-vs-navneet-kumar-gupta-rp-of-ansal-properties-and-infrastructure-ltd-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 20:38:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Spenta Sun City Pvt. Ltd. Vs. Moniveda Consultants LLP and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/spenta-sun-city-pvt-ltd-vs-moniveda-consultants-llp-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 07 Dec 2026 22:28:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Upholds Button Industries Liquidation Over Untested Sole CoC Claim](https://ibclaw.in/nclat-upholds-button-industries-liquidation-over-untested-sole-coc-claim/)
+- **Published:** Tue, 08 Dec 2026 01:50:04 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [M. Ashokan and Ors. Vs. Vadakara Coconut Farmers Producer Company Ltd. and Ors. – NCLT, Kochi Bench](https://ibclaw.in/m-ashokan-and-ors-vs-vadakara-coconut-farmers-producer-company-ltd-and-ors-nclt-kochi-bench/)
 - **Published:** Mon, 07 Dec 2026 05:22:50 +0000
