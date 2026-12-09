@@ -1,6 +1,34 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-08 18:56:53*
+*Last synced: 2026-12-09 11:52:25*
+
+### [Saddening: NCLAT on company moving Kerala High Court for expedited hearing before requesting the tribunal](https://www.barandbench.com/news/litigation/saddening-nclat-on-company-moving-kerala-high-court-for-expedited-hearing-before-requesting-the-tribunal)
+- **Published:** Wed, 09 Dec 2026 14:53:50 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [Another former executive moves NCLT against Oberoi Hotels over ₹28 crore claim](https://www.barandbench.com/news/another-former-executive-moves-nclt-against-oberoi-hotels-over-28-crore-claim)
+- **Published:** Wed, 09 Dec 2026 15:20:22 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [NCLAT Orders Status Quo on Shankarwadi Land During Spenta Sun City Appeal](https://ibclaw.in/nclat-orders-status-quo-on-shankarwadi-land-during-spenta-sun-city-appeal/)
+- **Published:** Wed, 09 Dec 2026 06:21:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Overdrive Electronics Pvt. Ltd. Vs. Tharuvai Ramachandran Ravichandran, RP of Cema Electric Lighting Products India Pvt. Ltd. and Anr. – NCLT, Chennai Bench](https://ibclaw.in/overdrive-electronics-pvt-ltd-vs-tharuvai-ramachandran-ravichandran-rp-of-cema-electric-lighting-products-india-pvt-ltd-and-anr-nclt-chennai-bench/)
+- **Published:** Wed, 09 Dec 2026 06:56:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Nawab Infrastructure Pvt. Ltd. Vs. Tharuvai Ramachandran Ravichandran, RP of Cema Electric Lighting Products India Pvt. Ltd. – NCLT, Chennai Bench](https://ibclaw.in/nawab-infrastructure-pvt-ltd-vs-tharuvai-ramachandran-ravichandran-rp-of-cema-electric-lighting-products-india-pvt-ltd-nclt-chennai-bench/)
+- **Published:** Wed, 09 Dec 2026 06:56:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Stays NCLT’s Separate CoC Framework for Ansal CIRP](https://ibclaw.in/nclat-stays-nclts-separate-coc-framework-for-ansal-cirp/)
+- **Published:** Wed, 09 Dec 2026 07:51:02 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Rejects Belated Documents in Section 241-242 Company Petition](https://ibclaw.in/nclat-rejects-belated-documents-in-section-241-242-company-petition/)
+- **Published:** Wed, 09 Dec 2026 09:21:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLAT Upholds Two-Year Suspension Despite Directory Regulation 35A Timelines](https://ibclaw.in/nclat-upholds-two-year-suspension-despite-directory-regulation-35a-timelines/)
 - **Published:** Tue, 08 Dec 2026 02:50:03 +0000
