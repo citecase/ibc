@@ -1,6 +1,42 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-10 03:28:48*
+*Last synced: 2026-12-10 23:20:40*
+
+### [PMLA Appeal Limitation Starts From Communication Of Order, Not From Pronouncement: Supreme Court](https://www.verdictum.in/supreme-court/pmla-appeal-limitation-runs-communication-pronouncement-or-website-upload-1627452)
+- **Published:** Thu, 10 Dec 2026 11:00:00 GMT
+- **Source:** https://verdictum.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 10 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-10-december-2026/)
+- **Published:** Thu, 10 Dec 2026 14:34:22 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Sanjay Kumar Jha, RP of Metcalfe Properties Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/sanjay-kumar-jha-rp-of-metcalfe-properties-pvt-ltd-nclt-new-delhi-bench-3/)
+- **Published:** Thu, 10 Dec 2026 19:31:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Runwal Construction Pvt. Ltd. Vs. Globus Stores Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/runwal-construction-pvt-ltd-vs-globus-stores-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Thu, 10 Dec 2026 20:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Drive India Enterprise Solutions Ltd. Vs. Valay Group and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/drive-india-enterprise-solutions-ltd-vs-valay-group-and-ors-nclt-mumbai-bench/)
+- **Published:** Thu, 10 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Vinit Gangwal, RP Vs. Kamalakar Sahebrao Patil and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/vinit-gangwal-rp-vs-kamalakar-sahebrao-patil-and-ors-nclt-mumbai-bench/)
+- **Published:** Thu, 10 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Sanjay Kumar Jha, RP of Metcalfe Properties Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/sanjay-kumar-jha-rp-of-metcalfe-properties-pvt-ltd-nclt-new-delhi-bench-2/)
+- **Published:** Thu, 10 Dec 2026 20:14:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [JSI Investments Pvt. Ltd. and Ors. Vs. Securities and Exchange Board of India – Securities Appellate Tribunal (SAT)](https://ibclaw.in/jsi-investments-pvt-ltd-and-ors-vs-securities-and-exchange-board-of-india-securities-appellate-tribunal-sat/)
+- **Published:** Thu, 10 Dec 2026 21:13:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Arun Khurana Vs. Securities and Exchange Board of India – Securities Appellate Tribunal (SAT)](https://ibclaw.in/arun-khurana-vs-securities-and-exchange-board-of-india-securities-appellate-tribunal-sat/)
+- **Published:** Thu, 10 Dec 2026 22:38:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [I.C.S.A (India) Ltd. Vs. National Stock Exchange of India Ltd. and Ors. – NCLT, Hyderabad Bench](https://ibclaw.in/i-c-s-a-india-ltd-vs-national-stock-exchange-of-india-ltd-and-ors-nclt-hyderabad-bench/)
 - **Published:** Wed, 09 Dec 2026 20:10:00 +0000
