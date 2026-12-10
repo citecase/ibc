@@ -1,6 +1,30 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-09 11:52:25*
+*Last synced: 2026-12-10 03:28:48*
+
+### [I.C.S.A (India) Ltd. Vs. National Stock Exchange of India Ltd. and Ors. – NCLT, Hyderabad Bench](https://ibclaw.in/i-c-s-a-india-ltd-vs-national-stock-exchange-of-india-ltd-and-ors-nclt-hyderabad-bench/)
+- **Published:** Wed, 09 Dec 2026 20:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Suraksha Realty Ltd. Vs. Vithal M. Dahake (RP) – NCLT, Mumbai Bench](https://ibclaw.in/suraksha-realty-ltd-vs-vithal-m-dahake-rp-nclt-mumbai-bench/)
+- **Published:** Wed, 09 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Asset Reconstruction Company (India) Ltd. Vs. Golden Years Properties Pvt. Ltd. and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/asset-reconstruction-company-india-ltd-vs-golden-years-properties-pvt-ltd-and-ors-nclt-mumbai-bench-2/)
+- **Published:** Wed, 09 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Kiran Sipani, Liquidator of Manglam Paper Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/kiran-sipani-liquidator-of-manglam-paper-pvt-ltd-nclt-ahmedabad-bench/)
+- **Published:** Wed, 09 Dec 2026 20:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NPV Insolvency Professionals Pvt. Ltd. Vs. Abhishek Mukherjee and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/npv-insolvency-professionals-pvt-ltd-vs-abhishek-mukherjee-and-ors-nclt-mumbai-bench/)
+- **Published:** Wed, 09 Dec 2026 20:14:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [SA Engineering Vs. Shapoorji Pallonji & Co. Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/sa-engineering-vs-shapoorji-pallonji-co-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Wed, 09 Dec 2026 20:14:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Saddening: NCLAT on company moving Kerala High Court for expedited hearing before requesting the tribunal](https://www.barandbench.com/news/litigation/saddening-nclat-on-company-moving-kerala-high-court-for-expedited-hearing-before-requesting-the-tribunal)
 - **Published:** Wed, 09 Dec 2026 14:53:50 +0530
