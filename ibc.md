@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-10 23:20:40*
+*Last synced: 2026-12-11 15:36:14*
+
+### [Nobal Jewels Pvt. Ltd. Vs. Tanman Jewels Pvt. Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/nobal-jewels-pvt-ltd-vs-tanman-jewels-pvt-ltd-nclat-principal-bench-new-delhi/)
+- **Published:** Thu, 10 Dec 2026 21:43:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Roseland Buildtech Pvt. Ltd. Vs. Vihaan 43 Realty Pvt. Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/roseland-buildtech-pvt-ltd-vs-vihaan-43-realty-pvt-ltd-nclat-principal-bench-new-delhi/)
+- **Published:** Fri, 11 Dec 2026 00:40:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [PMLA Appeal Limitation Starts From Communication Of Order, Not From Pronouncement: Supreme Court](https://www.verdictum.in/supreme-court/pmla-appeal-limitation-runs-communication-pronouncement-or-website-upload-1627452)
 - **Published:** Thu, 10 Dec 2026 11:00:00 GMT
