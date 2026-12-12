@@ -1,6 +1,22 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-11 15:36:14*
+*Last synced: 2026-12-12 09:51:29*
+
+### [NCLT slashes Lanco Infratech liquidator’s monthly fee from ₹5 lakh to ₹25,000](https://www.barandbench.com/news/nclt-slashes-lanco-infratech-liquidators-monthly-fee-from-5-lakh-to-25000)
+- **Published:** Sat, 12 Dec 2026 11:21:18 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 11 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-11-december-2026/)
+- **Published:** Fri, 11 Dec 2026 15:43:55 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBBI: Dayainder Singh Sidhu Takes Charge as Executive Director of Insolvency and Bankruptcy Board of India](https://ibclaw.in/ibbi-dayainder-singh-sidhu-takes-charge-as-executive-director-of-insolvency-and-bankruptcy-board-of-india/)
+- **Published:** Fri, 11 Dec 2026 16:02:24 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Refuses Stay on Section 7 IBC Proceedings in Roseland Case](https://ibclaw.in/nclat-refuses-stay-on-section-7-ibc-proceedings-in-roseland-case/)
+- **Published:** Sat, 12 Dec 2026 02:51:02 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Nobal Jewels Pvt. Ltd. Vs. Tanman Jewels Pvt. Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/nobal-jewels-pvt-ltd-vs-tanman-jewels-pvt-ltd-nclat-principal-bench-new-delhi/)
 - **Published:** Thu, 10 Dec 2026 21:43:00 +0000
