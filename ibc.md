@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-12 09:51:29*
+*Last synced: 2026-12-13 04:48:21*
+
+### [Latest Judgments on IBC, Company Law, Arbitration, SARFAESI, RERA and Allied Laws – November 2026 | IBC Laws Monthly Case Law Report](https://ibclaw.in/latest-judgments-on-ibc-company-law-arbitration-sarfaesi-rera-and-allied-laws-november-2026-ibc-laws-monthly-case-law-report/)
+- **Published:** Sat, 12 Dec 2026 11:07:46 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLT slashes Lanco Infratech liquidator’s monthly fee from ₹5 lakh to ₹25,000](https://www.barandbench.com/news/nclt-slashes-lanco-infratech-liquidators-monthly-fee-from-5-lakh-to-25000)
 - **Published:** Sat, 12 Dec 2026 11:21:18 +0530
