@@ -1,6 +1,42 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-13 04:48:21*
+*Last synced: 2026-12-13 22:05:23*
+
+### [Canara Bank Vs. Kishore Kumar Pallerla and Anr. – NCLT, Hyderabad Bench](https://ibclaw.in/canara-bank-vs-kishore-kumar-pallerla-and-anr-nclt-hyderabad-bench/)
+- **Published:** Sun, 13 Dec 2026 21:07:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [National Asset Reconstruction Company Ltd. Vs. Rohtak-Panipat Tollway Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/national-asset-reconstruction-company-ltd-vs-rohtak-panipat-tollway-pvt-ltd-nclt-ahmedabad-bench/)
+- **Published:** Sun, 13 Dec 2026 21:08:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Brinda Bidasaria Vs. Nirmala Devi Agarwal and Ors. – NCLT, Kolkata Bench](https://ibclaw.in/brinda-bidasaria-vs-nirmala-devi-agarwal-and-ors-nclt-kolkata-bench/)
+- **Published:** Sun, 13 Dec 2026 21:08:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [North Eastern Development Finance Corporation Ltd. (NEDFi) Vs. Umesh Senapati and Anr. – NCLT, Guwahati Bench](https://ibclaw.in/north-eastern-development-finance-corporation-ltd-nedfi-vs-umesh-senapati-and-anr-nclt-guwahati-bench/)
+- **Published:** Sun, 13 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Enertech Distribution Management Pvt. Ltd. and Anr. – NCLT, Ahmedabad Bench](https://ibclaw.in/enertech-distribution-management-pvt-ltd-and-anr-nclt-ahmedabad-bench/)
+- **Published:** Sun, 13 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Future Capital Investment Pvt. Ltd. Vs. Basuti Sales and Trading Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/future-capital-investment-pvt-ltd-vs-basuti-sales-and-trading-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Sun, 13 Dec 2026 21:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Balaji Shrirangrao Chaudhary – NCLT, Mumbai Bench](https://ibclaw.in/balaji-shrirangrao-chaudhary-nclt-mumbai-bench/)
+- **Published:** Sun, 13 Dec 2026 21:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Neha Jain Nemani, Liquidator of Rolta BI & Big Data Analytics Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/neha-jain-nemani-liquidator-of-rolta-bi-big-data-analytics-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Sun, 13 Dec 2026 21:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Vikas Garg Vs. Securities and Exchange Board of India – Securities Appellate Tribunal (SAT)](https://ibclaw.in/vikas-garg-vs-securities-and-exchange-board-of-india-securities-appellate-tribunal-sat/)
+- **Published:** Sun, 13 Dec 2026 21:11:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Latest Judgments on IBC, Company Law, Arbitration, SARFAESI, RERA and Allied Laws – November 2026 | IBC Laws Monthly Case Law Report](https://ibclaw.in/latest-judgments-on-ibc-company-law-arbitration-sarfaesi-rera-and-allied-laws-november-2026-ibc-laws-monthly-case-law-report/)
 - **Published:** Sat, 12 Dec 2026 11:07:46 +0000
