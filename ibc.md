@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-13 22:05:23*
+*Last synced: 2026-12-14 14:44:16*
+
+### [Insolvency Bulletin – Weekly Case Laws Digest: 7 December to 12 December, 2026](https://ibclaw.in/insolvency-bulletin-weekly-case-laws-digest-7-december-to-12-december-2026/)
+- **Published:** Mon, 14 Dec 2026 05:39:42 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 14 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-14-december-2026/)
+- **Published:** Mon, 14 Dec 2026 12:42:13 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Canara Bank Vs. Kishore Kumar Pallerla and Anr. – NCLT, Hyderabad Bench](https://ibclaw.in/canara-bank-vs-kishore-kumar-pallerla-and-anr-nclt-hyderabad-bench/)
 - **Published:** Sun, 13 Dec 2026 21:07:00 +0000
