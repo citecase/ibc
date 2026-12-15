@@ -1,6 +1,30 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-14 14:44:16*
+*Last synced: 2026-12-15 14:18:19*
+
+### [CA Annie Abraham (Liquidator) Vs. Arun Kumar Karerat and Ors. – NCLT, Kochi Bench](https://ibclaw.in/ca-annie-abraham-liquidator-vs-arun-kumar-karerat-and-ors-nclt-kochi-bench/)
+- **Published:** Mon, 14 Dec 2026 21:12:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Captain Parvataneni Venkata Krishna Mohan and Ors. Vs. Seaways Shipping and Logistics Ltd. and Ors. – NCLAT, Chennai Bench](https://ibclaw.in/captain-parvataneni-venkata-krishna-mohan-and-ors-vs-seaways-shipping-and-logistics-ltd-and-ors-nclat-chennai-bench/)
+- **Published:** Mon, 14 Dec 2026 23:16:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Resolution Plans 360 under IBC: Live Session with CA. (Dr.) Sunit Shah and Adv. Prachi Johri](https://ibclaw.in/resolution-plans-360-under-ibc-live-session-with-ca-dr-sunit-shah-and-adv-prachi-johri/)
+- **Published:** Tue, 15 Dec 2026 07:56:48 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [52 Landmark Supreme Court Judgments on Admission of Insolvency Applications under Section 7 of the IBC](https://ibclaw.in/landmark-supreme-court-judgments-section-7-ibc/)
+- **Published:** Tue, 15 Dec 2026 08:47:40 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 15 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-15-december-2026/)
+- **Published:** Tue, 15 Dec 2026 13:01:22 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Supreme Court Quashes NI Act Case Against Directors After CIRP](https://ibclaw.in/supreme-court-quashes-ni-act-case-against-directors-after-cirp/)
+- **Published:** Tue, 15 Dec 2026 13:16:08 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Insolvency Bulletin – Weekly Case Laws Digest: 7 December to 12 December, 2026](https://ibclaw.in/insolvency-bulletin-weekly-case-laws-digest-7-december-to-12-december-2026/)
 - **Published:** Mon, 14 Dec 2026 05:39:42 +0000
