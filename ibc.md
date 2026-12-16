@@ -1,6 +1,26 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-15 14:18:19*
+*Last synced: 2026-12-16 08:46:04*
+
+### [Saregama India Ltd. Vs. Tech4billion Media Pvt. Ltd. – NCLT, Bengaluru Bench](https://ibclaw.in/saregama-india-ltd-vs-tech4billion-media-pvt-ltd-nclt-bengaluru-bench/)
+- **Published:** Tue, 15 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Shanti Road and Construction Vs. Sadbhav Engineering Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/shanti-road-and-construction-vs-sadbhav-engineering-ltd-nclt-ahmedabad-bench/)
+- **Published:** Tue, 15 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Bodum Aussenhandels GmbH. Vs. Impact Therapeutics Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/bodum-aussenhandels-gmbh-vs-impact-therapeutics-ltd-nclt-mumbai-bench/)
+- **Published:** Tue, 15 Dec 2026 21:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Ahmedabad Reinstates SPS Autotubes CIRP After Resolution Plan Default](https://ibclaw.in/nclt-ahmedabad-reinstates-sps-autotubes-cirp-after-resolution-plan-default/)
+- **Published:** Wed, 16 Dec 2026 04:36:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Chennai Bars Pawnee From Board Takeover on Share Pledge Invocation](https://ibclaw.in/nclat-chennai-bars-pawnee-from-board-takeover-on-share-pledge-invocation/)
+- **Published:** Wed, 16 Dec 2026 05:20:04 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [CA Annie Abraham (Liquidator) Vs. Arun Kumar Karerat and Ors. – NCLT, Kochi Bench](https://ibclaw.in/ca-annie-abraham-liquidator-vs-arun-kumar-karerat-and-ors-nclt-kochi-bench/)
 - **Published:** Mon, 14 Dec 2026 21:12:00 +0000
