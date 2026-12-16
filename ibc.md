@@ -1,6 +1,34 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-16 08:46:04*
+*Last synced: 2026-12-16 21:19:22*
+
+### [North Eastern Development Finance Corporation Ltd. (NEDFi) Vs. Renu Devi Nayak and Anr. – NCLT, Guwahati Bench](https://ibclaw.in/north-eastern-development-finance-corporation-ltd-nedfi-vs-renu-devi-nayak-and-anr-nclt-guwahati-bench/)
+- **Published:** Wed, 16 Dec 2026 21:08:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Saurabh Singla Vs. State Bank of India – NCLT, Chandigarh Bench](https://ibclaw.in/saurabh-singla-vs-state-bank-of-india-nclt-chandigarh-bench/)
+- **Published:** Wed, 16 Dec 2026 21:08:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Deepak Kumar Mehta, Shareholder cum Director of Withlife Pvt. Ltd. Vs. Registrar of Companies – NCLT, Bengaluru Bench](https://ibclaw.in/deepak-kumar-mehta-shareholder-cum-director-of-withlife-pvt-ltd-vs-registrar-of-companies-nclt-bengaluru-bench/)
+- **Published:** Wed, 16 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Canara Bank Vs. Deepa Vijaya Chandran and Anr. – NCLT, Hyderabad Bench](https://ibclaw.in/canara-bank-vs-deepa-vijaya-chandran-and-anr-nclt-hyderabad-bench/)
+- **Published:** Wed, 16 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Pravin Shankar Borse and Anr. Vs. Manish Dawda, RP of Wadhwa Buildcon LLP – NCLT, Mumbai Bench](https://ibclaw.in/pravin-shankar-borse-and-anr-vs-manish-dawda-rp-of-wadhwa-buildcon-llp-nclt-mumbai-bench/)
+- **Published:** Wed, 16 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Shriniwas Spintex Industries Pvt. Ltd. Vs. Ravi Sethia and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/shriniwas-spintex-industries-pvt-ltd-vs-ravi-sethia-and-ors-nclt-mumbai-bench/)
+- **Published:** Wed, 16 Dec 2026 21:10:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Moser Baer Karamchari Union Vs. Moser Baer India Ltd. (Liquidation) – NCLT, Principal Bench](https://ibclaw.in/moser-baer-karamchari-union-vs-moser-baer-india-ltd-liquidation-nclt-principal-bench/)
+- **Published:** Wed, 16 Dec 2026 21:11:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Saregama India Ltd. Vs. Tech4billion Media Pvt. Ltd. – NCLT, Bengaluru Bench](https://ibclaw.in/saregama-india-ltd-vs-tech4billion-media-pvt-ltd-nclt-bengaluru-bench/)
 - **Published:** Tue, 15 Dec 2026 21:09:00 +0000
