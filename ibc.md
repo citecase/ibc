@@ -1,6 +1,22 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-16 21:19:22*
+*Last synced: 2026-12-17 06:24:29*
+
+### [NCLT approves Orient Cement's merger with Ambuja Cements](https://www.barandbench.com/news/nclt-approves-orient-cements-merger-with-ambuja-cements)
+- **Published:** Thu, 17 Dec 2026 11:23:06 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [Civitech Developers Pvt. Ltd. Vs. Ajeet Kumar Rai and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/civitech-developers-pvt-ltd-vs-ajeet-kumar-rai-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Thu, 17 Dec 2026 00:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [The Changing Landscape of Real Estate Insolvency: Decoding the IBBI Reforms of 30 October 2026 – By Arya Vansh Kamrah](https://ibclaw.in/the-changing-landscape-of-real-estate-insolvency-decoding-the-ibbi-reforms-of-30-october-2026-by-arya-vansh-kamrah/)
+- **Published:** Thu, 17 Dec 2026 05:11:12 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Orders Moser Baer Gratuity Recalculation to Include Special Allowance](https://ibclaw.in/nclt-orders-moser-baer-gratuity-recalculation-to-include-special-allowance/)
+- **Published:** Thu, 17 Dec 2026 06:20:06 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [North Eastern Development Finance Corporation Ltd. (NEDFi) Vs. Renu Devi Nayak and Anr. – NCLT, Guwahati Bench](https://ibclaw.in/north-eastern-development-finance-corporation-ltd-nedfi-vs-renu-devi-nayak-and-anr-nclt-guwahati-bench/)
 - **Published:** Wed, 16 Dec 2026 21:08:00 +0000
