@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-17 06:24:29*
+*Last synced: 2026-12-17 13:39:22*
+
+### [NCLT questions firm's ownership of Nestlé India shares bought nearly 5 decades ago](https://www.barandbench.com/news/litigation/nclt-questions-firms-ownership-of-nestl-india-shares-bought-nearly-5-decades-ago)
+- **Published:** Wed, 16 Dec 2026 16:37:22 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [NCLAT Upholds RERA Interest Consideration, Orders Principal Refund in 90 Days](https://ibclaw.in/nclat-upholds-rera-interest-consideration-orders-principal-refund-in-90-days/)
+- **Published:** Thu, 17 Dec 2026 07:50:05 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 17 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-17-december-2026/)
+- **Published:** Thu, 17 Dec 2026 13:37:31 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLT approves Orient Cement's merger with Ambuja Cements](https://www.barandbench.com/news/nclt-approves-orient-cements-merger-with-ambuja-cements)
 - **Published:** Thu, 17 Dec 2026 11:23:06 +0530
