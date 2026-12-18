@@ -1,6 +1,34 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-17 13:39:22*
+*Last synced: 2026-12-18 05:46:45*
+
+### [State Bank of India Vs. Sunita Kathuria – NCLT, Mumbai Bench](https://ibclaw.in/state-bank-of-india-vs-sunita-kathuria-nclt-mumbai-bench/)
+- **Published:** Thu, 17 Dec 2026 21:07:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [North Eastern Development Finance Corporation Ltd. (NEDFi) Vs. Basudev Nayak and Anr. – NCLT, Guwahati Bench](https://ibclaw.in/north-eastern-development-finance-corporation-ltd-nedfi-vs-basudev-nayak-and-anr-nclt-guwahati-bench/)
+- **Published:** Thu, 17 Dec 2026 21:08:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [ADM Joinflex India Pvt. Ltd. Vs. Syska Miterr Pvt. Ltd. – NCLT, Chandigarh Bench](https://ibclaw.in/adm-joinflex-india-pvt-ltd-vs-syska-miterr-pvt-ltd-nclt-chandigarh-bench/)
+- **Published:** Thu, 17 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Canara Bank Vs. N. Deepak Raj and Anr. – NCLT, Hyderabad Bench](https://ibclaw.in/canara-bank-vs-n-deepak-raj-and-anr-nclt-hyderabad-bench/)
+- **Published:** Thu, 17 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [State Tax Officer Vs. ARCK Resolution Professionals LLP – NCLT, Mumbai Bench](https://ibclaw.in/state-tax-officer-vs-arck-resolution-professionals-llp-nclt-mumbai-bench/)
+- **Published:** Thu, 17 Dec 2026 21:09:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [National Asset Reconstruction Company Ltd. Vs. International Amusement Ltd. – NCLT, Principal Bench](https://ibclaw.in/national-asset-reconstruction-company-ltd-vs-international-amusement-ltd-nclt-principal-bench/)
+- **Published:** Thu, 17 Dec 2026 21:11:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [The Haircut Illusion: Analysing Recovery under the IBC – By Pallavi Kumari](https://ibclaw.in/the-haircut-illusion-analysing-recovery-under-the-ibc-by-pallavi-kumari/)
+- **Published:** Fri, 18 Dec 2026 05:16:58 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLT questions firm's ownership of Nestlé India shares bought nearly 5 decades ago](https://www.barandbench.com/news/litigation/nclt-questions-firms-ownership-of-nestl-india-shares-bought-nearly-5-decades-ago)
 - **Published:** Wed, 16 Dec 2026 16:37:22 +0530
