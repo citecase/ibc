@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-18 05:46:45*
+*Last synced: 2026-12-18 13:12:39*
+
+### [Supreme Court: IBC Resolution Plan Pending NCLAT Appeal Bars Registered Office Shift Under Rule 30(9)](https://ibclaw.in/supreme-court-pending-nclat-appeal-bars-registered-office-shift-under-rule-309/)
+- **Published:** Fri, 18 Dec 2026 12:58:27 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [State Bank of India Vs. Sunita Kathuria – NCLT, Mumbai Bench](https://ibclaw.in/state-bank-of-india-vs-sunita-kathuria-nclt-mumbai-bench/)
 - **Published:** Thu, 17 Dec 2026 21:07:00 +0000
