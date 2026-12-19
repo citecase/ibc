@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-18 13:12:39*
+*Last synced: 2026-12-19 05:37:47*
+
+### [IBC Laws Today | Daily Case Laws Updates | 18 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-18-december-2026/)
+- **Published:** Fri, 18 Dec 2026 13:43:39 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Insolvency Bulletin – Weekly Case Laws Digest: 14 December to 19 December, 2026](https://ibclaw.in/insolvency-bulletin-weekly-case-laws-digest-14-december-to-19-december-2026/)
+- **Published:** Sat, 19 Dec 2026 05:26:47 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Supreme Court: IBC Resolution Plan Pending NCLAT Appeal Bars Registered Office Shift Under Rule 30(9)](https://ibclaw.in/supreme-court-pending-nclat-appeal-bars-registered-office-shift-under-rule-309/)
 - **Published:** Fri, 18 Dec 2026 12:58:27 +0000
