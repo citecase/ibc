@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-19 05:37:47*
+*Last synced: 2026-12-21 06:04:22*
+
+### [From Suspicion to Proof: The Accountant’s Problem in IBC Avoidance Transactions – By Adv. Saniya Mishra & Adv. Rudraksh Anand](https://ibclaw.in/from-suspicion-to-proof-the-accountants-problem-in-ibc-avoidance-transactions-by-by-adv-rudraksh-anand-adv-saniya-mishra/)
+- **Published:** Mon, 21 Dec 2026 05:58:49 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [IBC Laws Today | Daily Case Laws Updates | 18 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-18-december-2026/)
 - **Published:** Fri, 18 Dec 2026 13:43:39 +0000
