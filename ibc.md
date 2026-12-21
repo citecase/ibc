@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-21 06:04:22*
+*Last synced: 2026-12-21 15:58:30*
+
+### [Point At Which Offence U/S 138 NI Act Is Constituted Assumes Significance For Company Director's Liability: Supreme Court](https://www.verdictum.in/supreme-court/ravindra-banthia-v-sree-minerals-negotiable-instruments-act-directors-1628201)
+- **Published:** Mon, 21 Dec 2026 13:30:45 GMT
+- **Source:** https://verdictum.in/feed
+
+### [Supreme Court’s Landmark Judgments on Section 9 of the Insolvency and Bankruptcy Code, 2016 (IBC) | Judicial Precedents Compendium (JPC) Series](https://ibclaw.in/supreme-courts-landmark-judgments-on-section-9-of-the-insolvency-and-bankruptcy-code-2016-ibc-judicial-precedents-compendium-jpc-series/)
+- **Published:** Mon, 21 Dec 2026 10:28:19 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 21 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-21-december-2026/)
+- **Published:** Mon, 21 Dec 2026 14:14:42 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [From Suspicion to Proof: The Accountant’s Problem in IBC Avoidance Transactions – By Adv. Saniya Mishra & Adv. Rudraksh Anand](https://ibclaw.in/from-suspicion-to-proof-the-accountants-problem-in-ibc-avoidance-transactions-by-by-adv-rudraksh-anand-adv-saniya-mishra/)
 - **Published:** Mon, 21 Dec 2026 05:58:49 +0000
