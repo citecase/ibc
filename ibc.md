@@ -1,6 +1,34 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-22 00:57:13*
+*Last synced: 2026-12-22 14:29:18*
+
+### [Weekly Overview| Supreme Court Judgments: December 14 – December 18, 2026](https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269)
+- **Published:** Tue, 22 Dec 2026 11:30:54 GMT
+- **Source:** https://verdictum.in/feed
+
+### [Jasmine Varghese Vs. Tata Capital Ltd. and Anr. – NCLAT, Chennai Bench](https://ibclaw.in/jasmine-varghese-vs-tata-capital-ltd-and-anr-nclat-chennai-bench/)
+- **Published:** Tue, 22 Dec 2026 04:45:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [G. Babuji Vs. Stride Steels Pvt. Ltd. and Anr. – NCLAT, Chennai Bench](https://ibclaw.in/g-babuji-vs-stride-steels-pvt-ltd-and-anr-nclat-chennai-bench/)
+- **Published:** Tue, 22 Dec 2026 04:46:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [R. Kumar Vs. Bhanu Cerglaze Pvt. Ltd. and Anr. – NCLAT, Chennai Bench](https://ibclaw.in/r-kumar-vs-bhanu-cerglaze-pvt-ltd-and-anr-nclat-chennai-bench/)
+- **Published:** Tue, 22 Dec 2026 04:46:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [T. Johnson Vs. Anil Kumar Khicha, IRP of Jeffson Universal Logistics Pvt. Ltd. and Ors. – NCLAT, Chennai Bench](https://ibclaw.in/t-johnson-vs-anil-kumar-khicha-irp-of-jeffson-universal-logistics-pvt-ltd-and-ors-nclat-chennai-bench-2/)
+- **Published:** Tue, 22 Dec 2026 04:46:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [G K Ispat Pvt. Ltd. and Ors. Vs. Radico Khaitan Ltd. – NCLAT, Chennai Bench](https://ibclaw.in/g-k-ispat-pvt-ltd-and-ors-vs-radico-khaitan-ltd-nclat-chennai-bench/)
+- **Published:** Tue, 22 Dec 2026 04:46:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Oil India Ltd. Vs. Vijay Pitamber Lulla, RP and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/oil-india-ltd-vs-vijay-pitamber-lulla-rp-and-ors-nclat-principal-bench-new-delhi/)
+- **Published:** Tue, 22 Dec 2026 04:46:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Ezyhaul Pte. Ltd. (Singapore) Vs. Mulura Logistics Pvt. Ltd. – NCLT, Bengaluru Bench](https://ibclaw.in/ezyhaul-pte-ltd-singapore-vs-mulura-logistics-pvt-ltd-nclt-bengaluru-bench/)
 - **Published:** Mon, 21 Dec 2026 20:32:00 +0000
