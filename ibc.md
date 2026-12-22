@@ -1,6 +1,18 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-22 14:29:18*
+*Last synced: 2026-12-22 23:27:33*
+
+### [Jeneferson Dkhar Vs. Avishek Gupta, IRP of J.U.D. Cements Ltd. and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/jeneferson-dkhar-vs-avishek-gupta-irp-of-j-u-d-cements-ltd-and-ors-nclat-principal-bench-new-delhi-2/)
+- **Published:** Tue, 22 Dec 2026 22:43:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Bella Stays Pvt. Ltd. Vs. Amit Jain, RP of Neesa Leisure Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/bella-stays-pvt-ltd-vs-amit-jain-rp-of-neesa-leisure-ltd-nclat-principal-bench-new-delhi-2/)
+- **Published:** Tue, 22 Dec 2026 22:46:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Ajay Gupta Vs. Asset Reconstruction Company (India) Ltd. and Anr. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/ajay-gupta-vs-asset-reconstruction-company-india-ltd-and-anr-nclat-principal-bench-new-delhi/)
+- **Published:** Tue, 22 Dec 2026 22:46:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Weekly Overview| Supreme Court Judgments: December 14 – December 18, 2026](https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269)
 - **Published:** Tue, 22 Dec 2026 11:30:54 GMT
