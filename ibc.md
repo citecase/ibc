@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-21 15:58:30*
+*Last synced: 2026-12-22 00:57:13*
+
+### [Ezyhaul Pte. Ltd. (Singapore) Vs. Mulura Logistics Pvt. Ltd. – NCLT, Bengaluru Bench](https://ibclaw.in/ezyhaul-pte-ltd-singapore-vs-mulura-logistics-pvt-ltd-nclt-bengaluru-bench/)
+- **Published:** Mon, 21 Dec 2026 20:32:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Keyur Maniar Vs. Securities and Exchange Board of India – Securities Appellate Tribunal (SAT)](https://ibclaw.in/keyur-maniar-vs-securities-and-exchange-board-of-india-securities-appellate-tribunal-sat/)
+- **Published:** Mon, 21 Dec 2026 23:21:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Point At Which Offence U/S 138 NI Act Is Constituted Assumes Significance For Company Director's Liability: Supreme Court](https://www.verdictum.in/supreme-court/ravindra-banthia-v-sree-minerals-negotiable-instruments-act-directors-1628201)
 - **Published:** Mon, 21 Dec 2026 13:30:45 GMT
