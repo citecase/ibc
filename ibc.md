@@ -1,6 +1,22 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-22 23:27:33*
+*Last synced: 2026-12-23 14:12:44*
+
+### [NCLT allows Dhanlakshmi Packaging to withdraw insolvency plea against Bira  following settlement](https://www.barandbench.com/news/litigation/nclt-allows-dhanlakshmi-packaging-to-withdraw-insolvency-plea-against-bira-following-settlement)
+- **Published:** Wed, 23 Dec 2026 15:09:08 +0530
+- **Source:** https://www.barandbench.com/feed
+
+### [NCLT Hyderabad Reinstates Kobo Biotech CIRP After Resolution Plan Default](https://ibclaw.in/nclt-hyderabad-reinstates-kobo-biotech-cirp-after-resolution-plan-default/)
+- **Published:** Wed, 23 Dec 2026 08:35:04 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Ahmedabad Orders Bank of Baroda to Remove Fixed Deposit Lien](https://ibclaw.in/nclt-ahmedabad-orders-bank-of-baroda-to-remove-fixed-deposit-lien/)
+- **Published:** Wed, 23 Dec 2026 09:20:02 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 23 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-23-december-2026/)
+- **Published:** Wed, 23 Dec 2026 13:59:20 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Jeneferson Dkhar Vs. Avishek Gupta, IRP of J.U.D. Cements Ltd. and Ors. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/jeneferson-dkhar-vs-avishek-gupta-irp-of-j-u-d-cements-ltd-and-ors-nclat-principal-bench-new-delhi-2/)
 - **Published:** Tue, 22 Dec 2026 22:43:00 +0000
