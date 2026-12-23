@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-23 14:12:44*
+*Last synced: 2026-12-23 23:24:41*
+
+### [Principal Commissioner of Income Tax Delhi-20 Vs. Hulash Chand – Delhi High Court](https://ibclaw.in/principal-commissioner-of-income-tax-delhi-20-vs-hulash-chand-delhi-high-court/)
+- **Published:** Wed, 23 Dec 2026 20:18:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [NCLT allows Dhanlakshmi Packaging to withdraw insolvency plea against Bira  following settlement](https://www.barandbench.com/news/litigation/nclt-allows-dhanlakshmi-packaging-to-withdraw-insolvency-plea-against-bira-following-settlement)
 - **Published:** Wed, 23 Dec 2026 15:09:08 +0530
