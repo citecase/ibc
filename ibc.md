@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-24 06:35:12*
+*Last synced: 2026-12-24 19:07:09*
+
+### [IBC Laws Today | Daily Case Laws Updates | 24 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-24-december-2026/)
+- **Published:** Thu, 24 Dec 2026 14:33:21 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Madras High Court Upholds Annulment of Insolvent’s Pre-Adjudication Property Sale](https://ibclaw.in/madras-high-court-upholds-annulment-of-insolvents-pre-adjudication-property-sale/)
 - **Published:** Thu, 24 Dec 2026 00:52:02 +0000
