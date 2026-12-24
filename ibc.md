@@ -1,6 +1,26 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-23 23:24:41*
+*Last synced: 2026-12-24 06:35:12*
+
+### [Madras High Court Upholds Annulment of Insolvent’s Pre-Adjudication Property Sale](https://ibclaw.in/madras-high-court-upholds-annulment-of-insolvents-pre-adjudication-property-sale/)
+- **Published:** Thu, 24 Dec 2026 00:52:02 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Kochi Refuses Mediation Direction During IBC Moratorium](https://ibclaw.in/nclt-kochi-refuses-mediation-direction-during-ibc-moratorium/)
+- **Published:** Thu, 24 Dec 2026 01:50:05 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Chennai Upholds Liquidation, Rejects Round-Tripping Challenge to Financial Debt](https://ibclaw.in/nclat-chennai-upholds-liquidation-rejects-round-tripping-challenge-to-financial-debt/)
+- **Published:** Thu, 24 Dec 2026 02:50:04 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Chennai Sets Aside CIRP as ₹1 Crore Threshold Was Unproved](https://ibclaw.in/nclat-chennai-sets-aside-cirp-as-%e2%82%b91-crore-threshold-was-unproved/)
+- **Published:** Thu, 24 Dec 2026 03:51:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Orders ₹56.21 Lakh Interest Refund Over KIADB-Acquired Auction Property](https://ibclaw.in/nclat-orders-%e2%82%b956-21-lakh-interest-refund-over-kiadb-acquired-auction-property/)
+- **Published:** Thu, 24 Dec 2026 04:35:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Principal Commissioner of Income Tax Delhi-20 Vs. Hulash Chand – Delhi High Court](https://ibclaw.in/principal-commissioner-of-income-tax-delhi-20-vs-hulash-chand-delhi-high-court/)
 - **Published:** Wed, 23 Dec 2026 20:18:00 +0000
