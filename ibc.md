@@ -1,6 +1,22 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-24 19:07:09*
+*Last synced: 2026-12-25 18:55:27*
+
+### [When Interest Becomes Power: Rethinking Creditors’ Voting Rights – By Kunal Kumar & Aditya Pratap](https://ibclaw.in/when-interest-becomes-power-rethinking-creditors-voting-rights-by-kunal-kumar-aditya-pratap/)
+- **Published:** Fri, 25 Dec 2026 07:10:31 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLT Hyderabad Dismisses Oppression Plea Against LLP Under Companies Act](https://ibclaw.in/nclt-hyderabad-dismisses-oppression-plea-against-llp-under-companies-act/)
+- **Published:** Fri, 25 Dec 2026 09:22:02 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [IBC Laws Today | Daily Case Laws Updates | 25 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-25-december-2026/)
+- **Published:** Fri, 25 Dec 2026 11:53:26 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Chennai Remands Section 95 IBC Cases Over Pre-Decided Order Concern](https://ibclaw.in/nclat-chennai-remands-section-95-ibc-cases-over-pre-decided-order-concern/)
+- **Published:** Fri, 25 Dec 2026 15:51:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [IBC Laws Today | Daily Case Laws Updates | 24 December 2026](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-24-december-2026/)
 - **Published:** Thu, 24 Dec 2026 14:33:21 +0000
