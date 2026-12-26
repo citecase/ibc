@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-26 06:29:15*
+*Last synced: 2026-12-26 13:38:38*
+
+### [SFIO's Restitutionary Proceedings Serve No Purpose After Creditors' Settlement: Delhi High Court In NSEL Case](https://www.verdictum.in/delhi-high-court/bd-pawar-v-union-of-india-serious-fraud-investigation-office-1628478)
+- **Published:** Sat, 26 Dec 2026 11:10:31 GMT
+- **Source:** https://verdictum.in/feed
 
 ### [NCLAT Chennai Sets Aside CIRP as Settlement Liability Falls Below Threshold](https://ibclaw.in/nclat-chennai-sets-aside-cirp-as-settlement-liability-falls-below-threshold/)
 - **Published:** Sat, 26 Dec 2026 00:50:03 +0000
