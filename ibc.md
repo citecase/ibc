@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-26 13:38:38*
+*Last synced: 2026-12-26 22:17:07*
+
+### [Insolvency Bulletin – Weekly Case Laws Digest: 21 December to 26 December, 2026](https://ibclaw.in/insolvency-bulletin-weekly-case-laws-digest-21-december-to-26-december-2026/)
+- **Published:** Sat, 26 Dec 2026 13:47:17 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [SFIO's Restitutionary Proceedings Serve No Purpose After Creditors' Settlement: Delhi High Court In NSEL Case](https://www.verdictum.in/delhi-high-court/bd-pawar-v-union-of-india-serious-fraud-investigation-office-1628478)
 - **Published:** Sat, 26 Dec 2026 11:10:31 GMT
