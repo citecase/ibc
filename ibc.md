@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-25 18:55:27*
+*Last synced: 2026-12-26 06:29:15*
+
+### [NCLAT Chennai Sets Aside CIRP as Settlement Liability Falls Below Threshold](https://ibclaw.in/nclat-chennai-sets-aside-cirp-as-settlement-liability-falls-below-threshold/)
+- **Published:** Sat, 26 Dec 2026 00:50:03 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Rejects Oil India’s ₹86.94-Crore CIRP Cost Claim Against Fabtech](https://ibclaw.in/nclat-rejects-oil-indias-%e2%82%b986-94-crore-cirp-cost-claim-against-fabtech/)
+- **Published:** Sat, 26 Dec 2026 01:51:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [When Interest Becomes Power: Rethinking Creditors’ Voting Rights – By Kunal Kumar & Aditya Pratap](https://ibclaw.in/when-interest-becomes-power-rethinking-creditors-voting-rights-by-kunal-kumar-aditya-pratap/)
 - **Published:** Fri, 25 Dec 2026 07:10:31 +0000
