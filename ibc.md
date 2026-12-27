@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-26 22:17:07*
+*Last synced: 2026-12-27 13:50:27*
+
+### [Protected: Setting Aside Resolution Plans under The Insolvency and Bankruptcy Code, 2016: An Analysis of The Grounds for Intervention by The NCLT and NCLAT – By Sonalika](https://ibclaw.in/setting-aside-resolution-plans-under-the-insolvency-and-bankruptcy-code-2016-an-analysis-of-the-grounds-for-intervention-by-the-nclt-and-nclat-by-sonalika/)
+- **Published:** Sun, 27 Dec 2026 10:08:51 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Insolvency Bulletin – Weekly Case Laws Digest: 21 December to 26 December, 2026](https://ibclaw.in/insolvency-bulletin-weekly-case-laws-digest-21-december-to-26-december-2026/)
 - **Published:** Sat, 26 Dec 2026 13:47:17 +0000
