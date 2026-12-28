@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-27 13:50:27*
+*Last synced: 2026-12-28 22:52:43*
+
+### [C S Construction Company Pvt. Ltd. Vs. Chanakya Academy for Education and Training Pvt. Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/c-s-construction-company-pvt-ltd-vs-chanakya-academy-for-education-and-training-pvt-ltd-nclat-principal-bench-new-delhi/)
+- **Published:** Mon, 28 Dec 2026 22:08:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Protected: Setting Aside Resolution Plans under The Insolvency and Bankruptcy Code, 2016: An Analysis of The Grounds for Intervention by The NCLT and NCLAT – By Sonalika](https://ibclaw.in/setting-aside-resolution-plans-under-the-insolvency-and-bankruptcy-code-2016-an-analysis-of-the-grounds-for-intervention-by-the-nclt-and-nclat-by-sonalika/)
 - **Published:** Sun, 27 Dec 2026 10:08:51 +0000
