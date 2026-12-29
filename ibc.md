@@ -1,6 +1,30 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-28 22:52:43*
+*Last synced: 2026-12-29 20:18:36*
+
+### [Intec Capital Ltd. Vs. Swadesh Essfil Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/intec-capital-ltd-vs-swadesh-essfil-pvt-ltd-nclt-ahmedabad-bench/)
+- **Published:** Tue, 29 Dec 2026 19:58:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Tamil Nadu Industrial Development Corp Ltd. Vs. Mukul Kumar (RP) – NCLT, Chennai Bench](https://ibclaw.in/tamil-nadu-industrial-development-corp-ltd-vs-mukul-kumar-rp-nclt-chennai-bench/)
+- **Published:** Tue, 29 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Rajesh Kumar Agarwal – NCLT, Kolkata Bench](https://ibclaw.in/rajesh-kumar-agarwal-nclt-kolkata-bench/)
+- **Published:** Tue, 29 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Renahan Vamakesan – NCLT, Kochi Bench](https://ibclaw.in/renahan-vamakesan-nclt-kochi-bench/)
+- **Published:** Tue, 29 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Pawan J. Agrawal and Ors. Vs. VIP Realtors Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/pawan-j-agrawal-and-ors-vs-vip-realtors-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Tue, 29 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Turtle in Motion Pvt. Ltd. Vs. Regus Citygold Business Centre Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/turtle-in-motion-pvt-ltd-vs-regus-citygold-business-centre-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Tue, 29 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [C S Construction Company Pvt. Ltd. Vs. Chanakya Academy for Education and Training Pvt. Ltd. – NCLAT, Principal Bench, New Delhi](https://ibclaw.in/c-s-construction-company-pvt-ltd-vs-chanakya-academy-for-education-and-training-pvt-ltd-nclat-principal-bench-new-delhi/)
 - **Published:** Mon, 28 Dec 2026 22:08:00 +0000
