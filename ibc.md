@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-29 20:18:36*
+*Last synced: 2026-12-30 07:02:23*
+
+### [Manjula Reddy Tikkavarapu Vs. Registrar of Companies (RoC), Telangana and Anr. – NCLAT, Chennai Bench](https://ibclaw.in/manjula-reddy-tikkavarapu-vs-registrar-of-companies-roc-telangana-and-anr-nclat-chennai-bench/)
+- **Published:** Tue, 29 Dec 2026 20:20:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NCLAT Holds Commercial Lease Rental Arrears Are Operational Debt Under IBC](https://ibclaw.in/nclat-holds-commercial-lease-rental-arrears-are-operational-debt-under-ibc/)
+- **Published:** Wed, 30 Dec 2026 05:21:03 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Intec Capital Ltd. Vs. Swadesh Essfil Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/intec-capital-ltd-vs-swadesh-essfil-pvt-ltd-nclt-ahmedabad-bench/)
 - **Published:** Tue, 29 Dec 2026 19:58:00 +0000
