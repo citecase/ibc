@@ -1,6 +1,42 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-31 07:05:50*
+*Last synced: 2026-12-31 20:04:40*
+
+### [Mass Infrastructure Pvt. Ltd. Vs. Kunal Structure (India) Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/mass-infrastructure-pvt-ltd-vs-kunal-structure-india-pvt-ltd-nclt-ahmedabad-bench-3/)
+- **Published:** Thu, 31 Dec 2026 19:58:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Anil Kumar Dubey, (RP) – NCLT, Kolkata Bench](https://ibclaw.in/anil-kumar-dubey-rp-nclt-kolkata-bench/)
+- **Published:** Thu, 31 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Steel Authority of India Vs. Ashutosh Khemani, RP of Bhilai Jaypee Cement Ltd. – NCLT, Cuttack Bench](https://ibclaw.in/steel-authority-of-india-vs-ashutosh-khemani-rp-of-bhilai-jaypee-cement-ltd-nclt-cuttack-bench/)
+- **Published:** Thu, 31 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Sunil Laxman Somvanshi Vs. Harish Kant Kaushik (RP) and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/sunil-laxman-somvanshi-vs-harish-kant-kaushik-rp-and-ors-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 19:59:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Kedar Mulye, RP of Lake District Realty Pvt. Ltd. Vs. Pune Kondhwa Realty Pvt. Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/kedar-mulye-rp-of-lake-district-realty-pvt-ltd-vs-pune-kondhwa-realty-pvt-ltd-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Prassan Navin Kumar Sinha, RP HN Reacon Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/prassan-navin-kumar-sinha-rp-hn-reacon-pvt-ltd-nclt-new-delhi-bench/)
+- **Published:** Thu, 31 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Kotak Mahindra Bank Ltd. Vs. Berrys Auto Ancillaries Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/kotak-mahindra-bank-ltd-vs-berrys-auto-ancillaries-pvt-ltd-nclt-new-delhi-bench/)
+- **Published:** Thu, 31 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Ramesh Shetty, RP of Acute Retail Infra Pvt. Ltd. Vs. Digamber Jadhav and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/ramesh-shetty-rp-of-acute-retail-infra-pvt-ltd-vs-digamber-jadhav-and-ors-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Ravikant Modi Vs. Indian Bank – NCLT, Mumbai Bench](https://ibclaw.in/ravikant-modi-vs-indian-bank-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 20:00:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Omprakash Saini and Ors. Vs. Asahi Infrastructure and Projects Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/omprakash-saini-and-ors-vs-asahi-infrastructure-and-projects-ltd-nclt-mumbai-bench/)
 - **Published:** Thu, 31 Dec 2026 04:00:00 +0000
