@@ -1,6 +1,26 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-30 07:02:23*
+*Last synced: 2026-12-31 07:05:50*
+
+### [Omprakash Saini and Ors. Vs. Asahi Infrastructure and Projects Ltd. – NCLT, Mumbai Bench](https://ibclaw.in/omprakash-saini-and-ors-vs-asahi-infrastructure-and-projects-ltd-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 04:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Deepak Dharampal Jain Vs. Primus Corporation – NCLT, Mumbai Bench](https://ibclaw.in/deepak-dharampal-jain-vs-primus-corporation-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 04:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Anish Niranjan Nanavati (RP) Vs. Deputy Commissioner of Commercial Taxes (Audit) and Ors. – NCLT, Mumbai Bench](https://ibclaw.in/anish-niranjan-nanavati-rp-vs-deputy-commissioner-of-commercial-taxes-audit-and-ors-nclt-mumbai-bench/)
+- **Published:** Thu, 31 Dec 2026 04:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Noida Power Company Ltd. Vs. AIMS Golf Town Developers Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/noida-power-company-ltd-vs-aims-golf-town-developers-pvt-ltd-nclt-new-delhi-bench/)
+- **Published:** Thu, 31 Dec 2026 04:01:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [Chaya Gupta, RP of Greater Kailash Hospitals Pvt. Ltd. Vs. Madhya Pradesh Paschim Kshetra Vidyut Vitaran Co. Ltd. – NCLT, Indore Bench](https://ibclaw.in/chaya-gupta-rp-of-greater-kailash-hospitals-pvt-ltd-vs-madhya-pradesh-paschim-kshetra-vidyut-vitaran-co-ltd-nclt-indore-bench/)
+- **Published:** Thu, 31 Dec 2026 04:01:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Manjula Reddy Tikkavarapu Vs. Registrar of Companies (RoC), Telangana and Anr. – NCLAT, Chennai Bench](https://ibclaw.in/manjula-reddy-tikkavarapu-vs-registrar-of-companies-roc-telangana-and-anr-nclat-chennai-bench/)
 - **Published:** Tue, 29 Dec 2026 20:20:00 +0000
