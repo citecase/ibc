@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2027-01-01 07:29:22*
+*Last synced: 2027-01-01 20:17:43*
+
+### [IBC Laws Today | Daily Case Laws Updates | 1 January 2027](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-1-january-2027/)
+- **Published:** Fri, 01 Jan 2027 11:11:39 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Nidhi Poddar, RP for Almighty Advertising Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/nidhi-poddar-rp-for-almighty-advertising-pvt-ltd-nclt-new-delhi-bench/)
 - **Published:** Thu, 31 Dec 2026 21:00:00 +0000
