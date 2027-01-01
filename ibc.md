@@ -1,6 +1,14 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2026-12-31 20:04:40*
+*Last synced: 2027-01-01 07:29:22*
+
+### [Nidhi Poddar, RP for Almighty Advertising Pvt. Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/nidhi-poddar-rp-for-almighty-advertising-pvt-ltd-nclt-new-delhi-bench/)
+- **Published:** Thu, 31 Dec 2026 21:00:00 +0000
+- **Source:** https://ibclaw.in/feed
+
+### [NDTV Convergence Ltd. – NCLT, New Delhi Bench](https://ibclaw.in/ndtv-convergence-ltd-nclt-new-delhi-bench/)
+- **Published:** Thu, 31 Dec 2026 21:00:00 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [Mass Infrastructure Pvt. Ltd. Vs. Kunal Structure (India) Pvt. Ltd. – NCLT, Ahmedabad Bench](https://ibclaw.in/mass-infrastructure-pvt-ltd-vs-kunal-structure-india-pvt-ltd-nclt-ahmedabad-bench-3/)
 - **Published:** Thu, 31 Dec 2026 19:58:00 +0000
