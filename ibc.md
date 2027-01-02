@@ -1,6 +1,10 @@
 # IBC & Insolvency Updates
 
-*Last synced: 2027-01-01 20:17:43*
+*Last synced: 2027-01-02 06:57:00*
+
+### [NCLT Mumbai Sets Aside JDA Termination During IBC Moratorium](https://ibclaw.in/nclt-mumbai-sets-aside-jda-termination-during-ibc-moratorium/)
+- **Published:** Sat, 02 Jan 2027 06:21:02 +0000
+- **Source:** https://ibclaw.in/feed
 
 ### [IBC Laws Today | Daily Case Laws Updates | 1 January 2027](https://ibclaw.in/ibc-laws-today-daily-case-laws-updates-1-january-2027/)
 - **Published:** Fri, 01 Jan 2027 11:11:39 +0000
